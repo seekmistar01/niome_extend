@@ -1,0 +1,6 @@
+{
+  "threshold": 0.5499999999999999,
+  "default_k": 26,
+  "oof_score_threshold": 0.6795151885812003,
+  "oof_score_topk_oracle": 0.709436294703532
+}

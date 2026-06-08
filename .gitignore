@@ -1,0 +1,6 @@
+_work/
+__pycache__/
+*.pyc
+*.log
+aln.sorted.bam
+aln.sorted.bam.*
